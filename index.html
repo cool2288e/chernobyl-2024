@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Відлуння Чорнобиля</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="hero">
+        <h1>ВІДЛУННЯ <span class="accent">ЧОРНОБИЛЯ</span></h1>
+        <p>1986 — 2024. Минуле вчить, сучасність попереджає.</p>
+    </header>
+
+    <main class="container">
+        
+        <section class="topic-section split-section">
+            <div class="split-col">
+                <img src="img1.jpg" alt="Чорнобиль" class="topic-img top-img">
+                <p><strong>Чорнобильська АЕС (РБМК):</strong> Старі реактори працювали на горючому графіті та не мали захисного купола. Тому під час вибуху всі радіоактивні речовини миттєво викинуло у відкрите повітря.</p>
+            </div>
+            <div class="split-col">
+                <img src="img2.jpg" alt="Запорізька АЕС" class="topic-img top-img">
+                <p><strong>Запорізька АЕС (ВВЕР):</strong> Це сучасні водно-водяні реактори без графіту. Найважливіша відмінність — <strong>контейнмент</strong> (надміцний залізобетонний купол завтовшки понад метр). Цей захист витримує землетруси та навіть падіння літака, гарантуючи, що радіація залишиться заблокованою всередині.</p>
+            </div>
+        </section>
+
+        <section class="topic-section text-only">
+            <h2>Що зараз відбувається на ЗАЕС?</h2>
+            <p>Зараз станція перебуває під окупацією, і головним ризиком є втрата зовнішнього живлення, яке критично потрібне для роботи насосів охолодження.</p>
+            <p style="margin-top: 10px;"><strong>Чи варто панікувати?</strong> Ні. Наразі всі енергоблоки переведені в безпечний режим «холодного зупину». Реактори повністю заглушені, їхня температура зведена до мінімуму, що практично виключає ризик катастрофи чорнобильського масштабу.</p>
+        </section>
+
+        <section class="topic-section align-left">
+            <div class="img-wrapper illustration-img">
+                <img src="img4.jpg" alt="Ілюстрація тіла з променями" class="topic-img">
+            </div>
+            <div class="text-wrapper">
+                <h2>Якої радіації нам варто боятися?</h2>
+                <p>Радіація руйнує клітини тіла на рівні ДНК, але її вплив буває різним:</p>
+                <ul class="custom-list">
+                    <li><strong>Зовнішнє опромінення (Фон):</strong> Це гамма-промені, які проходять крізь нас, мов рентген. Захиститися від них відносно легко: достатньо сховатися за товстими бетонними стінами або покинути зону ураження. Як тільки ви відходите — вплив припиняється.</li>
+                    <li><strong>Внутрішнє опромінення (Зараження): Це справжня небезпека.</strong> Якщо вдихнути радіоактивний пил або випити заражену воду, ізотопи назавжди осідають в органах і руйнують їх зсередини 24/7. Тому ключове правило виживання — носити якісний респіратор і ніколи не вживати відкриту воду чи їжу в зоні аварії.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="topic-section align-right">
+            <div class="text-wrapper">
+                <h2>Як контролювати небезпеку?</h2>
+                <ul class="custom-list">
+                    <li><strong>Одиниці виміру:</strong> Рівень радіації у навколишньому просторі вимірюють у Рентгенах. А от біологічну шкоду, яку отримав організм людини — у Зівертах (Зв).</li>
+                    <li><strong>Природний фон:</strong> Ми завжди живемо при мінімальному безпечному фоні. Для України нормальним вважається показник від <strong>0,1 до 0,14 мікрозівертів на годину (мкЗв/год)</strong>.</li>
+                    <li><strong>Коли починати хвилюватися?</strong> Офіційно безпечною межею є показник до <strong>0,3 мкЗв/год</strong>. За даними контролюючих органів, зараз радіаційний фон як навколо ЗАЕС, так і по всій країні знаходиться в абсолютній нормі.</li>
+                </ul>
+            </div>
+            <div class="img-wrapper dosimeter-img">
+                <img src="img3.jpg" alt="Дозиметр" class="topic-img">
+            </div>
+        </section>
+
+        <div class="share-container">
+            <button id="shareButton" class="action-button">Поділитися посиланням</button>
+            <span id="shareMessage" class="share-status" style="display: none;">Посилання скопійовано!</span>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Не панікуй. Аналізуй.</p>
+        <p class="small-text">Проєкт "Відлуння Чорнобиля". Виконано: Сизьоненко Денис, студент групи 24.</p>
+    </footer>
+
+    <script>
+        document.getElementById('shareButton').addEventListener('click', function() {
+            const siteUrl = window.location.href;
+            const el = document.createElement('textarea');
+            el.value = siteUrl;
+            document.body.appendChild(el);
+            el.select();
+            document.execCommand('copy'); 
+            document.body.removeChild(el); 
+
+            const messageEl = document.getElementById('shareMessage');
+            messageEl.style.display = 'inline';
+
+            setTimeout(function() {
+                messageEl.style.display = 'none';
+            }, 3000);
+        });
+    </script>
+
+</body>
+</html>
